@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**notanomix/notanomix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Not Anomix
 
-Here are some ideas to get you started:
+Quality-of-life, privacy, and activity plugins for **Valenced**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[[https://img.shields.io/badge/Valenced-Anomix's%20Plugins-5865F2?style=for-the-badge&logo=discord&logoColor=white]](https://github.com/notanomix/valenced-plugins)
+[[https://img.shields.io/badge/Install-index.json-2EA043?style=for-the-badge&logo=githubpages&logoColor=white]](https://notanomix.github.io/valenced-plugins/index.json)
+
+</div>
+
+### Featured Project
+- **[Anomix's Plugins](https://github.com/notanomix/valenced-plugins)** — Utility, privacy, and activity logging plugins for Valenced (`v1.0.0`).
+
+### Quick Install in Valenced
+`Settings > Valenced > Advanced > Repository URL`
+```text
+[https://notanomix.github.io/valenced-plugins/index.json](https://notanomix.github.io/valenced-plugins/index.json)
