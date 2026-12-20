@@ -1,11 +1,17 @@
 <div align="center">
 
-# Not Anomix
+<h1>Not Anomix</h1>
 
-Quality-of-life, privacy, and activity plugins for **Valenced**.
+<p>Quality-of-life, privacy, and activity plugins for <strong>Valenced</strong>.</p>
 
-[[https://img.shields.io/badge/Valenced-Anomix's%20Plugins-5865F2?style=for-the-badge&logo=discord&logoColor=white]](https://github.com/notanomix/valenced-plugins)
-[[https://img.shields.io/badge/Install-index.json-2EA043?style=for-the-badge&logo=githubpages&logoColor=white]](https://notanomix.github.io/valenced-plugins/index.json)
+<p>
+  <a href="https://github.com/notanomix/valenced-plugins">
+    <img src="https://img.shields.io/badge/Valenced-Anomix's%20Plugins-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Anomix's Plugins" />
+  </a>
+  <a href="https://notanomix.github.io/valenced-plugins/index.json">
+    <img src="https://img.shields.io/badge/Install-index.json-2EA043?style=for-the-badge&logo=githubpages&logoColor=white" alt="Install index.json" />
+  </a>
+</p>
 
 </div>
 
@@ -13,6 +19,6 @@ Quality-of-life, privacy, and activity plugins for **Valenced**.
 - **[Anomix's Plugins](https://github.com/notanomix/valenced-plugins)** — Utility, privacy, and activity logging plugins for Valenced (`v1.0.0`).
 
 ### Quick Install in Valenced
-`Settings > Valenced > Advanced > Repository URL`
-```text
-[https://notanomix.github.io/valenced-plugins/index.json](https://notanomix.github.io/valenced-plugins/index.json)
+Go to **Settings > Valenced > Advanced > Repository URL**, paste the link below, and tap **Add repository**:
+
+`https://notanomix.github.io/valenced-plugins/index.json`
