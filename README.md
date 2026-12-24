@@ -1,19 +1,19 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;h1&gt;Not Anomix&lt;/h1&gt;
+<h1>Not Anomix</h1>
 
-&lt;p&gt;Building web tools, Discord utilities, and private projects.&lt;/p&gt;
+<p>Building web tools, Discord utilities, and private projects.</p>
 
-&lt;p&gt;
-  &lt;a href=&quot;https://discord-vr-status.notanomix.workers.dev/&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Live-VR%20Status-0b1220?style=for-the-badge&amp;logo=cloudflareworkers&amp;logoColor=7dd3fc&quot; alt=&quot;VR Status&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://discord.com/users/1385124172757467166&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Discord-DM%20Me-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot; alt=&quot;DM on Discord&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p>
+  <a href="https://discord-vr-status.notanomix.workers.dev/">
+    <img src="https://img.shields.io/badge/Live-VR%20Status-0b1220?style=for-the-badge&logo=cloudflareworkers&logoColor=7dd3fc" alt="VR Status" />
+  </a>
+  <a href="https://discord.com/users/1385124172757467166">
+    <img src="https://img.shields.io/badge/Discord-DM%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="DM on Discord" />
+  </a>
+</p>
 
-&lt;/div&gt;
+</div>
 
 ### What I'm Building
 - **[VR Status · Headless Spoof](https://discord-vr-status.notanomix.workers.dev/)** — 24/7 Meta Quest VR badge & custom Discord Rich Presence running headlessly on Cloudflare Workers.
