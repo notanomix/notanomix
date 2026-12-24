@@ -1,24 +1,23 @@
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-<h1>Not Anomix</h1>
+&lt;h1&gt;Not Anomix&lt;/h1&gt;
 
-<p>Quality-of-life, privacy, and activity plugins for <strong>Valenced</strong>.</p>
+&lt;p&gt;Building web tools, Discord utilities, and private projects.&lt;/p&gt;
 
-<p>
-  <a href="https://github.com/notanomix/valenced-plugins">
-    <img src="https://img.shields.io/badge/Valenced-Anomix's%20Plugins-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Anomix's Plugins" />
-  </a>
-  <a href="https://notanomix.github.io/valenced-plugins/index.json">
-    <img src="https://img.shields.io/badge/Install-index.json-2EA043?style=for-the-badge&logo=githubpages&logoColor=white" alt="Install index.json" />
-  </a>
-</p>
+&lt;p&gt;
+  &lt;a href=&quot;https://discord-vr-status.notanomix.workers.dev/&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Live-VR%20Status-0b1220?style=for-the-badge&amp;logo=cloudflareworkers&amp;logoColor=7dd3fc&quot; alt=&quot;VR Status&quot; /&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://discord.com/users/1385124172757467166&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Discord-DM%20Me-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot; alt=&quot;DM on Discord&quot; /&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 
-</div>
+&lt;/div&gt;
 
-### Featured Project
-- **[Anomix's Plugins](https://github.com/notanomix/valenced-plugins)** — Utility, privacy, and activity logging plugins for Valenced (`v1.0.0`).
+### What I'm Building
+- **[VR Status · Headless Spoof](https://discord-vr-status.notanomix.workers.dev/)** — 24/7 Meta Quest VR badge & custom Discord Rich Presence running headlessly on Cloudflare Workers.
+- **Private Valenced Plugins** — Still developing custom Valenced plugins privately rather than maintaining a public repository.
 
-### Quick Install in Valenced
-Go to **Settings > Valenced > Advanced > Repository URL**, paste the link below, and tap **Add repository**:
-
-`https://notanomix.github.io/valenced-plugins/index.json`
+### Want to Try Something?
+If you'd like to try my private Valenced plugins or anything else I'm working on, **[DM me on Discord](https://discord.com/users/1385124172757467166)**.
