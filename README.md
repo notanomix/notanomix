@@ -16,7 +16,7 @@
 </div>
 
 ### What I'm Building
-- **[VR Status · Headless Spoof](https://vrstatus.kdns.fr/)** — 24/7 all-device Discord Platform Spoof (VR, Desktop, Mobile, Web, PlayStation 5, Xbox) & custom Rich Presence running headlessly on Node.js.
+- **[VR Status · Headless Spoof](https://vrstatus.kdns.fr/)** — 24/7 all-device Discord Platform Spoof (VR, Desktop, Mobile, Web, Console) & custom Rich Presence running headlessly on Node.js.
 - **Private Valenced Plugins** — Still developing custom Valenced plugins privately rather than maintaining a public repository.
 
 ### Want to Try Something?
