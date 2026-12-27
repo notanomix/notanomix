@@ -8,16 +8,16 @@
   <a href="https://vrstatus.kdns.fr/">
     <img src="https://img.shields.io/badge/Live-VR%20Status-0b1220?style=for-the-badge&logo=nodedotjs&logoColor=7dd3fc" alt="VR Status" />
   </a>
-  <a href="https://discord.com/users/1385124172757467166">
-    <img src="https://img.shields.io/badge/Discord-DM%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="DM on Discord" />
+  <a href="https://discord.gg/SagZH6K6PC">
+    <img src="https://img.shields.io/badge/Discord-Support%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="VR Status Support" />
   </a>
 </p>
 
 </div>
 
 ### What I'm Building
-- **[VR Status · Headless Spoof](https://vrstatus.kdns.fr/)** — 24/7 all-device Discord Platform Spoof (VR, Desktop, Mobile, Web, Console) & custom Rich Presence running headlessly on Node.js.
-- **Private Valenced Plugins** — Still developing custom Valenced plugins privately rather than maintaining a public repository.
+- **[VR Status](https://vrstatus.kdns.fr/)** — 24/7 Discord VR status across all 5 platforms (VR, Desktop, Mobile, Web, Console) with customizable Rich Presence.
+- **Private Valenced Plugins** — Custom plugins for Valenced developed and shared privately instead of in a public repo.
 
 ### Want to Try Something?
-If you'd like to try my private Valenced plugins or anything else I'm working on, **[DM me on Discord](https://discord.com/users/1385124172757467166)**.
+Join **[VR Status Support](https://discord.gg/SagZH6K6PC)** for help with VR Status, updates, or access to my private Valenced plugins.
