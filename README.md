@@ -2,7 +2,7 @@
 
 <h1>Not Anomix</h1>
 
-<p>Building web tools, Discord utilities, and private projects.</p>
+<p>Building Discord web tools, utilities, and private Valenced plugins.</p>
 
 <p>
   <a href="https://vrstatus.kdns.fr/">
@@ -16,8 +16,8 @@
 </div>
 
 ### What I'm Building
-- **[VR Status](https://vrstatus.kdns.fr/)** — 24/7 Discord VR status across all 5 platforms (VR, Desktop, Mobile, Web, Console) with customizable Rich Presence.
-- **Private Valenced Plugins** — Custom plugins for Valenced developed and shared privately instead of in a public repo.
+- **[VR Status](https://vrstatus.kdns.fr/)** — 24/7 Discord VR badge and custom Rich Presence across all 5 platforms (VR, Desktop, Mobile, Web, and Console).
+- **Private Valenced Plugins** — Custom plugins for Valenced built and shared privately.
 
-### Want to Try Something?
-Join **[VR Status Support](https://discord.gg/SagZH6K6PC)** for help with VR Status, updates, or access to my private Valenced plugins.
+### Support & Access
+Join **[VR Status Support](https://discord.gg/SagZH6K6PC)** for VR Status help, updates, or access to my private Valenced plugins.
