@@ -20,7 +20,7 @@
 
 ### What I'm Building
 - **[VR Status](https://vrstatus.kdns.fr/)** — 24/7 Discord VR badge and custom Rich Presence across all 5 platforms (VR, Desktop, Mobile, Web, and Console).
-- **[Anomix's Plugins](https://github.com/notanomix/valenced-plugins)** — Public plugins for Valenced with chat commands, text effects and handy tools.
+- **[Anomix's Plugins](https://github.com/notanomix/valenced-plugins)** — Valenced plugins by Not Anomix.
 
 ### Install Anomix's Plugins
 In Valenced, open **Settings > Valenced > Plugins**, tap the gear, and add:
